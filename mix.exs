@@ -8,7 +8,7 @@ defmodule VintageNetMobile.MixProject do
     [
       app: :vintage_net_mobile,
       version: @version,
-      elixir: "~> 1.15",
+      elixir: "~> 1.17",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
       compilers: [:elixir_make, :leex | Mix.compilers()],
